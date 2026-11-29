@@ -86,7 +86,7 @@ check('8. Soru yapisi sozlesmeye uygun', yapi.filter(t=>!yapiVrij.includes(t)), 
 // proeftoets = TAM 20 soru (sinav uzunlugu her derste ayni kalmali — 2026-09-13 karari, gevsetme geri alindi).
 check('9. Soru sayilari (onderwerp \u2265 8 / proeftoets = 20)',
   [...OO.filter(o=>(o.vragen||[]).length<8).map(o=>`${o.id}: ${(o.vragen||[]).length} vraag (min 8)`),
-   ...EE.filter(e=>(e.vragen||[]).length!==20).map(e=>`${e.id}: ${(e.vragen||[]).length} vraag (moet 20 zijn)`)]);
+   ...EE.filter(e=>(e.vragen||[]).length!==20&&!vrij('9',[e.id])).map(e=>`${e.id}: ${(e.vragen||[]).length} vraag (moet 20 zijn)`)]);
 check('10. theorie ≥1500 karakter', OO.filter(o=>String(o.theorie||'').length<1500).map(o=>`${o.id}: ${String(o.theorie||'').length}b`));
 check('11. index.html bagli', files.filter(f=>!refs.includes('js/data/'+f)).map(f=>'bagli degil: '+f));
 

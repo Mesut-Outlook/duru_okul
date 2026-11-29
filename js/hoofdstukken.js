@@ -1,6 +1,6 @@
 /* AUTO-GEGENEREERD door tools/build_hoofdstukken.js — NIET handmatig bewerken. */
 window.DURU_HOOFDSTUKKEN = {
-  "gegenereerd": "2026-11-28",
+  "gegenereerd": "2026-11-29",
   "jaar": "2026-2027",
   "vakken": {
     "aardrijkskunde": {
@@ -2536,6 +2536,26 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-h3-sch-h2-100": 2,
         "ex-h3-sch-h2-101": 2,
         "ex-h3-sch-h2-102": 2,
+        "ex-h3-sch-h2-103": 2,
+        "ex-h3-sch-h2-104": 2,
+        "ex-h3-sch-h2-105": 2,
+        "ex-h3-sch-h2-106": 2,
+        "ex-h3-sch-h2-107": 2,
+        "ex-h3-sch-h2-108": 2,
+        "ex-h3-sch-h2-109": 2,
+        "ex-h3-sch-h2-110": 2,
+        "ex-h3-sch-h2-111": 2,
+        "ex-h3-sch-h2-112": 2,
+        "ex-h3-sch-h2-113": 2,
+        "ex-h3-sch-h2-114": 2,
+        "ex-h3-sch-h2-115": 2,
+        "ex-h3-sch-h2-116": 2,
+        "ex-h3-sch-h2-117": 2,
+        "ex-h3-sch-h2-118": 2,
+        "ex-h3-sch-h2-119": 2,
+        "ex-h3-sch-h2-120": 2,
+        "ex-h3-sch-h2-121": 2,
+        "ex-h3-sch-h2-122": 2,
         "ex-h3-sch-h3-1": 3,
         "ex-h3-sch-h3-2": 3,
         "ex-h3-sch-h3-3": 3,
@@ -2678,6 +2698,26 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-h3-sch-h2-100": ["Toets 100 — §2.1/§2.2 Moleculen bewegen, micro en macro", "2026-11-28", "2.1", "mwwmmmwmoimwmimwmiwm"],
         "ex-h3-sch-h2-101": ["Toets 101 — Gemengd H2 + herhaling H1", "2026-11-28", "mix", "imwmmwmimoimwmwmwmwm"],
         "ex-h3-sch-h2-102": ["Toets 102 — Eindtoets H2: alles door elkaar (2)", "2026-11-28", "mix", "mimmwmwimomwmimwmwwm"],
+        "ex-h3-sch-h2-103": ["Toets 103 — §2.1 Waarnemen: macro versus micro", "2026-11-29", "2.1", "mmmmmmmmmmwwwwwwiiio"],
+        "ex-h3-sch-h2-104": ["Toets 104 — §2.1 Moleculen en hun grootte", "2026-11-29", "2.1", "mmmmmmmmmmwwwwwwiiio"],
+        "ex-h3-sch-h2-105": ["Toets 105 — §2.1 De drie fasen op microniveau", "2026-11-29", "2.1", "mmmmmmmmmmwwwwwwiiio"],
+        "ex-h3-sch-h2-106": ["Toets 106 — §2.1 Zuivere stoffen, oplossingen en emulsies", "2026-11-29", "2.1", "mmmmmmmmmmwwwwwwiiio"],
+        "ex-h3-sch-h2-107": ["Toets 107 — §2.1 Modellen en Blauwe honden", "2026-11-29", "2.1", "mmmmmmmmmmwwwwwwiiio"],
+        "ex-h3-sch-h2-108": ["Toets 108 — §2.2 Atomen, verbindingen en molecuulmodellen", "2026-11-29", "2.2", "mmmmmmmmmmwwwwwwiiio"],
+        "ex-h3-sch-h2-109": ["Toets 109 — §2.2 Symbolen van atoomsoorten (tabel 2.13)", "2026-11-29", "2.2", "mmmmmmmmmmwwwwwwiiio"],
+        "ex-h3-sch-h2-110": ["Toets 110 — §2.2 Het periodiek systeem: groepen en perioden", "2026-11-29", "2.2", "mmmmmmmmmmwwwwwwiiio"],
+        "ex-h3-sch-h2-111": ["Toets 111 — §2.2 Metalen, niet-metalen en losse atomen", "2026-11-29", "2.2", "mmmmmmmmmmwwwwwwiiio"],
+        "ex-h3-sch-h2-112": ["Toets 112 — §2.2 Verdieping: Miller-Urey & gemengd §2.2", "2026-11-29", "2.2", "mmmmmmmmmmwwwwwwiiio"],
+        "ex-h3-sch-h2-113": ["Toets 113 — §2.3 Coëfficiënt en index: uitschrijven en tellen", "2026-11-29", "2.3", "mmmmmmmmmmwwwwwwiiio"],
+        "ex-h3-sch-h2-114": ["Toets 114 — §2.3 Zeven paren en formules uit je hoofd", "2026-11-29", "2.3", "mmmmmmmmmmwwwwwwiiio"],
+        "ex-h3-sch-h2-115": ["Toets 115 — §2.3 Systematische naamgeving: formule → naam", "2026-11-29", "2.3", "mmmmmmmmmmwwwwwwiiio"],
+        "ex-h3-sch-h2-116": ["Toets 116 — §2.3 Van systematische naam naar formule", "2026-11-29", "2.3", "mmmmmmmmmmwwwwwwiiio"],
+        "ex-h3-sch-h2-117": ["Toets 117 — §2.3 Molecuulmassa en massapercentage", "2026-11-29", "2.3", "mmmmmmmmmmwwwwwwiiio"],
+        "ex-h3-sch-h2-118": ["Toets 118 — §2.4 Atoommodellen: Dalton, Thomson en Rutherford", "2026-11-29", "2.4", "mmmmmmmmmmwwwwwwiiio"],
+        "ex-h3-sch-h2-119": ["Toets 119 — §2.4 Protonen, neutronen en elektronen", "2026-11-29", "2.4", "mmmmmmmmmmwwwwwwiiio"],
+        "ex-h3-sch-h2-120": ["Toets 120 — §2.4 Atoomnummer, massagetal en neutronen tellen", "2026-11-29", "2.4", "mmmmmmmmmmwwwwwwiiio"],
+        "ex-h3-sch-h2-121": ["Toets 121 — §2.4 Isotopen en notaties", "2026-11-29", "2.4", "mmmmmmmmmmwwwwwwiiio"],
+        "ex-h3-sch-h2-122": ["Toets 122 — §2.4 Relatieve atoommassa & eindherhaling §2.4", "2026-11-29", "2.4", "mmmmmmmmmmwwwwwwiiio"],
         "ex-h3-sch-h3-1": ["Toets 1 — 3.1 Reactiekenmerken", "2026-09-23", "3.1", "mmmmmmmmmmmmwwwwiiio"],
         "ex-h3-sch-h3-2": ["Toets 2 — 3.2 Reactievergelijkingen", "2026-09-23", "3.2", "mmmmmmmmmmmwwwwiiiio"],
         "ex-h3-sch-h3-3": ["Toets 3 — 3.3 Massaverhoudingen", "2026-09-23", "3.3", "mmmmmmmmmmwwwwiiiiio"],
@@ -2744,7 +2784,7 @@ window.DURU_HOOFDSTUKKEN = {
       },
       "aantalExamens": {
         "1": 59,
-        "2": 53,
+        "2": 73,
         "3": 5,
         "4": 6,
         "5": 6,
@@ -2763,6 +2803,12 @@ window.DURU_HOOFDSTUKKEN = {
     },
     "wiskunde": {
       "hoofdstukken": [
+        {
+          "nr": 91,
+          "label": "Herkansing H3",
+          "titel": "Herkansing toets H3",
+          "icoon": "🔁"
+        },
         {
           "nr": 1,
           "titel": "Lineaire en exponentiële formules",
@@ -2911,7 +2957,16 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-wiskunde-h1h2-gemengd-5": 2,
         "ex-wiskunde-gemengd-20261120-1": 2,
         "ex-wiskunde-gemengd-20261120-2": 2,
-        "ex-wiskunde-gemengd-20261120-3": 2
+        "ex-wiskunde-gemengd-20261120-3": 2,
+        "ex-wiskunde-herkansing-h3-1": 91,
+        "ex-wiskunde-herkansing-h3-2": 91,
+        "ex-wiskunde-herkansing-h3-3": 91,
+        "ex-wiskunde-herkansing-h3-4": 91,
+        "ex-wiskunde-herkansing-h3-5": 91,
+        "ex-wiskunde-herkansing-h3-6": 91,
+        "ex-wiskunde-herkansing-h3-7": 91,
+        "ex-wiskunde-herkansing-h3-8": 91,
+        "ex-wiskunde-herkansing-h3-9": 91
       },
       "examenInfo": {
         "ex-wiskunde-h2-1": ["Proeftoets 1 — Verhoudingstabel & Cirkeldiagram", "2026-07-21", "", "mmmmmmmmmmwwwwiiiioo"],
@@ -3044,7 +3099,16 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-wiskunde-h1h2-gemengd-5": ["Proeftoets 128 — Gemengd H1 + H2 (5/5)", "2026-11-07", "mix", "wwmwimmimmiwiwiiimim"],
         "ex-wiskunde-gemengd-20261120-1": ["Proeftoets 129 — Gemengd H2 + H1 + herhaling (1/3)", "2026-11-20", "mix", "iiimimiiiiimmmiiimmm"],
         "ex-wiskunde-gemengd-20261120-2": ["Proeftoets 130 — Gemengd H2 + H1 + herhaling (2/3)", "2026-11-20", "mix", "iiiiimimiiiiiimmmmiw"],
-        "ex-wiskunde-gemengd-20261120-3": ["Proeftoets 131 — Gemengd H2 + H1 + herhaling (3/3)", "2026-11-20", "mix", "iiimmmimiiimmmiimiim"]
+        "ex-wiskunde-gemengd-20261120-3": ["Proeftoets 131 — Gemengd H2 + H1 + herhaling (3/3)", "2026-11-20", "mix", "iiimmmimiiimmmiimiim"],
+        "ex-wiskunde-herkansing-h3-1": ["Herkansing H3 · Vraag 1 — Lijnen en hun snijpunt", "2026-11-29", "1", "mmiimimiim"],
+        "ex-wiskunde-herkansing-h3-2": ["Herkansing H3 · Vraag 2 — Formules substitueren", "2026-11-29", "2", "iimwmiimim"],
+        "ex-wiskunde-herkansing-h3-3": ["Herkansing H3 · Vraag 3 — Exponentiële groei", "2026-11-29", "3", "mmiiiiiiww"],
+        "ex-wiskunde-herkansing-h3-4": ["Herkansing H3 · Vraag 4 — Haakjes wegwerken, berg of dal", "2026-11-29", "4", "iimimwwimi"],
+        "ex-wiskunde-herkansing-h3-5": ["Herkansing H3 · Vraag 5 — Formule bij parabool zoeken", "2026-11-29", "5", "mmmmmmmiww"],
+        "ex-wiskunde-herkansing-h3-6": ["Herkansing H3 · Vraag 6 — De top van een parabool", "2026-11-29", "6", "iimmiiiiii"],
+        "ex-wiskunde-herkansing-h3-7": ["Herkansing H3 · Vraag 7 — Nulpunten door ontbinden (tunnel)", "2026-11-29", "7", "iiiimmiiii"],
+        "ex-wiskunde-herkansing-h3-8": ["Herkansing H3 · Vraag 8 — Toepassing: de brug", "2026-11-29", "8", "iiiiiimiiw"],
+        "ex-wiskunde-herkansing-h3-9": ["Herkansing H3 · Vraag 9 — Tabel maken en parabool tekenen", "2026-11-29", "9", "iiiiiiwwmw"]
       },
       "onderwerpHoofdstuk": {
         "h1-begrippen": 1,
@@ -3063,7 +3127,8 @@ window.DURU_HOOFDSTUKKEN = {
       "aantalExamens": {
         "1": 70,
         "2": 51,
-        "90": 10
+        "90": 10,
+        "91": 9
       },
       "aantalOnderwerpen": {
         "1": 1,

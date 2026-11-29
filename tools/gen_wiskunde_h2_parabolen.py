@@ -225,7 +225,7 @@ def q22_snijx(rng):
     lo, hi = min(s, t), max(s, t)
     return MC(f"Wat zijn de snijpunten van de parabool bij {gefact(a, s, t)} met de x-as?", f"({n(lo)}, 0) en ({n(hi)}, 0)",
               [f"({n(-lo)}, 0) en ({n(-hi)}, 0)", f"(0, {n(lo)}) en (0, {n(hi)})", f"({n(lo)}, 0) en ({n(-hi)}, 0)", f"({n(-lo)}, 0) en ({n(hi)}, 0)"],
-              f"Los {voor(a)}{fac(s)}{fac(t)} = 0 op: {fac(s)} = 0 of {fac(t)} = 0, dus x = {n(s)} of x = {n(t)}. Let op het teken: bij (x + 3) hoort x = −3.")
+              f"Los {voor(a)}{fac(s)}{fac(t)} = 0 op: {fac(s)} = 0 of {fac(t)} = 0, dus x = {n(s)} of x = {n(t)}. Let op het teken: bij {fac(s)} hoort x = {n(s)}.")
 
 def q22_b_zoeken(rng):
     xt = keuze(rng, [-4, -3, -2, -1, 1, 2, 3, 4]); k = keuze(rng, [x for x in range(-12, 13) if x])

@@ -10,6 +10,15 @@
   // Nog geen hoofdstukken/onderwerpen — die komen zodra Duru materiaal aanlevert.
   DURU.hoofdstukken = [
     {
+      // Herkansing van de schooltoets H3 (stof H1 + H2). nr 91 = alleen een sleutel; getoond als `label`.
+      nr: 91,
+      label: "Herkansing H3",
+      titel: "Herkansing toets H3",
+      icoon: "🔁",
+      kleur: "#ea580c",
+      beschrijving: "Per toetsvraag van de herkansing één toets van 10 vragen: snijpunt lijnen, substitueren, exponentiële groei, haakjes & berg/dal, parabolen herkennen, top, nulpunten, brug en tabel."
+    },
+    {
       nr: 1,
       titel: "Lineaire en exponentiële formules",
       icoon: "📈",

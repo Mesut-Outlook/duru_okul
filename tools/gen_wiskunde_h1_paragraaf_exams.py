@@ -475,9 +475,9 @@ def q13_herleid(rng):
         break
     pv = rng.choice(["p", "N", "w"])
     goed = lin(-m * k, m * c0 + n, pv, "a")
-    return MC(f"Substitueer de formule {r}a + {s}q = {Tq} in de formule {lin(m, n, pv, 'q')} en vereenvoudig. (Herleid eerst de eerste formule naar q = …)", goed,
+    return MC(f"Substitueer de formule {fmt(F(r))}a + {s}q = {Tq} in de formule {lin(m, n, pv, 'q')} en vereenvoudig. (Herleid eerst de eerste formule naar q = …)", goed,
               [lin(m * k, m * c0 + n, pv, "a"), lin(-m * k, c0 + n, pv, "a"), lin(-k, m * c0 + n, pv, "a"), lin(-m * r, m * Tq + n, pv, "a")],
-              f"{s}q = {Tq} − {r}a, dus q = {expr(-k, c0).replace('x', 'a')}. Invullen: {pv} = {fmt(m)}({expr(-k, c0).replace('x', 'a')}) {'+' if n > 0 else '−'} {fmt(abs(n))} = {goed.split(' = ')[1]}.")
+              f"{s}q = {Tq} {'−' if r > 0 else '+'} {abs(r)}a, dus q = {expr(-k, c0).replace('x', 'a')}. Invullen: {pv} = {fmt(m)}({expr(-k, c0).replace('x', 'a')}) {'+' if n > 0 else '−'} {fmt(abs(n))} = {goed.split(' = ')[1]}.")
 
 def q13_nul(rng):
     k = F(rng.choice([2, 3, 4, 5, 6])); c = F(rng.randint(3, 30)); d = F(rng.choice([2, 3, 4, 5]))
