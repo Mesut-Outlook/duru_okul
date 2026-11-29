@@ -13,6 +13,7 @@ işi yapar, sonucu ve durumu buraya geri yazar. Politika: `docs/PIPELINE.md`.
 - **Son işler**: TASK-31 (open_check 32 bulgu düzeltmesi, agy) · TASK-32 (biologie H11 ek toetsler, agy) · TASK-33 (aardrijkskunde §1.4/§1.5 + economie §2.3/§4.2/§4.3 ek toetsler, agy) · engels H1/H2 + scheikunde H2 ek toetsler (Opus, 2026-10-29) · biologie H11 (Opus, 2026-10-29).
 - **Toets kapsamı (2026-10-29)**: biologie 11.1–11.4, ak 1.4–1.5, economie 2.3/4.1–4.3, scheikunde 2.1–2.4, engels H1–H2 → her konu ≥10 paragraf toetsi ✅.
 - **Son işler (2026-11-01)**: TASK-34 economie 78–95 + `h4-1/h4-2-begrippen` · geschiedenis H1 ex-36…45 + `h1-begrippen` (Opus + Sonnet, push edildi).
+- **Bitti (2026-11-29, agy + Opus denetimi)**: **TASK-46** — `scheikunde` H2 her paragrafa (§2.1–§2.4) 5'er yeni test (`ex-h3-sch-h2-103`…`122`, toplam 20 test / 400 soru) — denetlendi, push edildi.
 - **Açık**: nederlands öğretmen notları (PLAN, kullanıcı onayı bekliyor) · TASK-19 / TASK-09 BLOCKED (materyal) · TASK-20 karar bekliyor.
 
 ## 2026-09-20 · Bulut senkron veri kaybı (Opus) — KAPANDI, iki adım onay bekliyor
@@ -650,6 +651,27 @@ Yeni sınavlar: 20 soru, nokta. Ayrıca yalnız kendi dosyalarını `git add` et
 - Opus denetimi: bron 4/9/13 (bio), bron 11/21/23 (ak) PDF'e karşı doğrulandı. **Kural 19 en sık kusurdu** (invul cevabı mc şıkkında): bir Sonnet reviewer 40 testte düzeltti; 116–120 §1.2 etiketiyle yazılmıştı → düzeltildi. Kalan: bazı waaronwaar ifadeleri mc doğrusunu tekrar ediyor (bio 48, 49, 52, 54, 58).
 
 ## Pending Tasks
+### TASK-46 · scheikunde H2: her §'a 5 ek proeftoets (ex-h3-sch-h2-103…122)  [status: DONE ✅ — 2026-11-29 Opus denetimi: teslim_check 163 bulgu (27 gerçek LEK) + kitap dışı/yanlış ifadeler (118 Dalton/Rutherford, 107 kopersulfaat, "element") → Sonnet script üzerinden düzeltti; gate 18/18, open_check 0, teslim_check temiz; push edildi]
+- **Atanan**: agy (Antigravity) → **Opus denetimi bekleniyor** (kullanıcı isteği: *"schekunde de unite 2 den her bir bolumden 5 er test daha yarat — claude a bildir o kontrl edecek"*).
+- **Amaç**: Scheikunde HAVO 3 Hoofdstuk 2 (*Bouwstenen van stoffen*) için her paragraftan (§2.1, §2.2, §2.3, §2.4) 5'er yeni proeftoets (toplam 20 test, 400 soru) üretmek.
+- **Girdi**: `inbox/2026-2027/scheikunde/scheikunde_h02_bouwstenen-van-stoffen.ocr.txt` (Chemie Overal HAVO 3 H2) + `python3 tools/zwakte.py scheikunde --hf=2 --fouten` canlı bulut hata analizi.
+- **Çıktı**:
+  - Üretici betik: `tools/gen_scheikunde_h2_extra_103_122.py`
+  - Test dosyaları (`havo3/scheikunde/js/data/examen_h2_103.js` … `examen_h2_122.js`, 20 dosya):
+    - **§2.1**: `103–107` (macro/micro, moleculen/triljoen, drie fasen, zuivere stoffen/oplossingen/emulsies, modellen & Blauwe honden)
+    - **§2.2**: `108–112` (atomen/verbindingen/molecuulmodellen, symbolen tabel 2.13, PS groepen/perioden, metalen/niet-metalen/losse atomen, Miller-Urey & gemengd §2.2)
+    - **§2.3**: `113–117` (coëfficiënt & index uitschrijven, 7 tweeatomige + formules uit je hoofd, formule→naam, naam→formule, molecuulmassa & massapercentage)
+    - **§2.4**: `118–122` (Dalton/Thomson/Rutherford, protonen/neutronen/elektronen, atoomnummer/massagetal/neutronen, isotopen & notaties, relatieve atoommassa & herhaling §2.4)
+  - Bağlantılar ve dokümanlar: `havo3/scheikunde/index.html`, `js/hoofdstukken.js`, `index.html` (`?v=20261129`), `havo3/CLAUDE.md` (sıradaki H2 id: `h2-123`).
+- **Biçim & Kurallar**: Her test 20 soru (`10 mc / 6 waar-onwaar [3 onwaar] / 3 invul / 1 korte open`), tüm formüller Unicode (`H₂O`, `¹⁸₈O`, `1−`), `invul` asla kimyasal formül değil, mevcut testler ve id'ler dokunulmadı (`mode 'x'`).
+- **agy notu (2026-11-29)**:
+  - `node tools/gate.js scheikunde` → **18/18 geçti** (`onderwerp 33 · proeftoets 160 · toplam 3510 vraag`; H2: 73 proeftoets)
+  - `node tools/open_check.js scheikunde` → **1591 open soru, 0 sorun**
+  - `node tools/build_hoofdstukken.js --check` → **güncel**
+  - `node tools/teslim_check.js scheikunde 103 "bohr|elektronenschil|valentie|chadwick|avogadro|covalent"` → **0 yasak terim, 0 KORTSTE (>%40)**
+  - `node --check` 20/20 dosya temiz.
+  - **Commit/push yapılmadı** — Opus denetimi sonrası onay bekleniyor.
+
 ### TASK-45 · scheikunde: son 10 denemenin yanlışlarından herhaling toetsen (h1-59…60, h2-62…67)  [status: DONE ✅ 2026-11-10 — agy payı: h2-64…67 TAMAMLANDI ✅]
 Kullanıcı isteği (2026-11-10): "Kimyada da son 10 sınavdaki yanlışlardan test üret" (tarih TASK-44 gibi: hata olan her bölüme 2 test; agy + Sonnet).
 Son 10 deneme (06-10 → 11-10): h2-32, h1-3, h1-32, h2-15, h2-50 (×2), h2-13, h2-14, h2-6, h2-51 → 56 yanlış/boş. Açık sorular çoğunlukla **boş** → kısa open.
