@@ -69,7 +69,7 @@ DURU.registerExamen({
     {
       "type": "mc",
       "vraag": "Wat zijn de snijpunten van de parabool bij y = 2(x − 8)(x + 1) met de x-as?",
-      "uitleg": "Los 2(x − 8)(x + 1) = 0 op: (x − 8) = 0 of (x + 1) = 0, dus x = 8 of x = −1. Let op het teken: bij (x + 3) hoort x = −3.",
+      "uitleg": "Los 2(x − 8)(x + 1) = 0 op: (x − 8) = 0 of (x + 1) = 0, dus x = 8 of x = −1. Let op het teken: bij (x − 8) hoort x = 8.",
       "opties": [
         "(−1, 0) en (−8, 0)",
         "(1, 0) en (−8, 0)",

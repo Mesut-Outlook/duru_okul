@@ -52,7 +52,7 @@ DURU.register({
     {
       "type": "mc",
       "vraag": "Wat zijn de snijpunten van de parabool bij y = ½(x − 9)(x + 5) met de x-as?",
-      "uitleg": "Los ½(x − 9)(x + 5) = 0 op: (x − 9) = 0 of (x + 5) = 0, dus x = 9 of x = −5. Let op het teken: bij (x + 3) hoort x = −3.",
+      "uitleg": "Los ½(x − 9)(x + 5) = 0 op: (x − 9) = 0 of (x + 5) = 0, dus x = 9 of x = −5. Let op het teken: bij (x − 9) hoort x = 9.",
       "opties": [
         "(5, 0) en (−9, 0)",
         "(−5, 0) en (9, 0)",

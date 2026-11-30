@@ -45,7 +45,7 @@ DURU.registerExamen({
     {
       "type": "mc",
       "vraag": "Wat zijn de snijpunten van de parabool bij y = ½(x + 4)(x − 4) met de x-as?",
-      "uitleg": "Los ½(x + 4)(x − 4) = 0 op: (x + 4) = 0 of (x − 4) = 0, dus x = −4 of x = 4. Let op het teken: bij (x + 3) hoort x = −3.",
+      "uitleg": "Los ½(x + 4)(x − 4) = 0 op: (x + 4) = 0 of (x − 4) = 0, dus x = −4 of x = 4. Let op het teken: bij (x + 4) hoort x = −4.",
       "opties": [
         "(4, 0) en (−4, 0)",
         "(0, −4) en (0, 4)",
@@ -105,7 +105,7 @@ DURU.registerExamen({
     {
       "type": "mc",
       "vraag": "Wat zijn de snijpunten van de parabool bij y = 2(x − 5)(x − 3) met de x-as?",
-      "uitleg": "Los 2(x − 5)(x − 3) = 0 op: (x − 5) = 0 of (x − 3) = 0, dus x = 5 of x = 3. Let op het teken: bij (x + 3) hoort x = −3.",
+      "uitleg": "Los 2(x − 5)(x − 3) = 0 op: (x − 5) = 0 of (x − 3) = 0, dus x = 5 of x = 3. Let op het teken: bij (x − 5) hoort x = 5.",
       "opties": [
         "(0, 3) en (0, 5)",
         "(3, 0) en (5, 0)",

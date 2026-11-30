@@ -57,7 +57,7 @@ DURU.registerExamen({
     {
       "type": "mc",
       "vraag": "Wat zijn de snijpunten van de parabool bij y = −2(x + 6)(x + 5) met de x-as?",
-      "uitleg": "Los −2(x + 6)(x + 5) = 0 op: (x + 6) = 0 of (x + 5) = 0, dus x = −6 of x = −5. Let op het teken: bij (x + 3) hoort x = −3.",
+      "uitleg": "Los −2(x + 6)(x + 5) = 0 op: (x + 6) = 0 of (x + 5) = 0, dus x = −6 of x = −5. Let op het teken: bij (x + 6) hoort x = −6.",
       "opties": [
         "(−6, 0) en (−5, 0)",
         "(6, 0) en (5, 0)",

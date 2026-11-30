@@ -39,7 +39,7 @@ DURU.registerExamen({
     {
       "type": "mc",
       "vraag": "Wat zijn de snijpunten van de parabool bij y = (x + 4)(x + 5) met de x-as?",
-      "uitleg": "Los (x + 4)(x + 5) = 0 op: (x + 4) = 0 of (x + 5) = 0, dus x = −4 of x = −5. Let op het teken: bij (x + 3) hoort x = −3.",
+      "uitleg": "Los (x + 4)(x + 5) = 0 op: (x + 4) = 0 of (x + 5) = 0, dus x = −4 of x = −5. Let op het teken: bij (x + 4) hoort x = −4.",
       "opties": [
         "(−5, 0) en (−4, 0)",
         "(−5, 0) en (4, 0)",
@@ -105,7 +105,7 @@ DURU.registerExamen({
     {
       "type": "mc",
       "vraag": "Wat zijn de snijpunten van de parabool bij y = (x + 8)(x − 4) met de x-as?",
-      "uitleg": "Los (x + 8)(x − 4) = 0 op: (x + 8) = 0 of (x − 4) = 0, dus x = −8 of x = 4. Let op het teken: bij (x + 3) hoort x = −3.",
+      "uitleg": "Los (x + 8)(x − 4) = 0 op: (x + 8) = 0 of (x − 4) = 0, dus x = −8 of x = 4. Let op het teken: bij (x + 8) hoort x = −8.",
       "opties": [
         "(−8, 0) en (−4, 0)",
         "(0, −8) en (0, 4)",

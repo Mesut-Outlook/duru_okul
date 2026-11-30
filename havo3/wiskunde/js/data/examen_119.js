@@ -69,7 +69,7 @@ DURU.registerExamen({
     {
       "type": "mc",
       "vraag": "Wat zijn de snijpunten van de parabool bij y = (x − 7)(x − 9) met de x-as?",
-      "uitleg": "Los (x − 7)(x − 9) = 0 op: (x − 7) = 0 of (x − 9) = 0, dus x = 7 of x = 9. Let op het teken: bij (x + 3) hoort x = −3.",
+      "uitleg": "Los (x − 7)(x − 9) = 0 op: (x − 7) = 0 of (x − 9) = 0, dus x = 7 of x = 9. Let op het teken: bij (x − 7) hoort x = 7.",
       "opties": [
         "(7, 0) en (9, 0)",
         "(−7, 0) en (−9, 0)",

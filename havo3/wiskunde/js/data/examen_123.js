@@ -69,7 +69,7 @@ DURU.registerExamen({
     {
       "type": "mc",
       "vraag": "Wat zijn de snijpunten van de parabool bij y = −(x + 2)(x − 5) met de x-as?",
-      "uitleg": "Los −(x + 2)(x − 5) = 0 op: (x + 2) = 0 of (x − 5) = 0, dus x = −2 of x = 5. Let op het teken: bij (x + 3) hoort x = −3.",
+      "uitleg": "Los −(x + 2)(x − 5) = 0 op: (x + 2) = 0 of (x − 5) = 0, dus x = −2 of x = 5. Let op het teken: bij (x + 2) hoort x = −2.",
       "opties": [
         "(−2, 0) en (−5, 0)",
         "(−2, 0) en (5, 0)",
