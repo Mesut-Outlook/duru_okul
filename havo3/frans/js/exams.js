@@ -390,6 +390,10 @@
   function invulGoed(antw, v) {
     var inv = normaliseer(antw);
     if (inv === "") return false;
+    // exact:true: alleen volledige match (anders telt 'finis' goed in 'finissons'). Zie docs/ENGINE_SPEC.md.
+    if (v.exact) {
+      return String(v.antwoord).split("|").some(function (a) { return normaliseer(a) === inv; });
+    }
     var getal = leesGetal(antw);
     var tekstAlts = [];
     var goed = String(v.antwoord).split("|").some(function (a) {

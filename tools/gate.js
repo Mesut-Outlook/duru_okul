@@ -88,7 +88,10 @@ check('9. Soru sayilari (onderwerp \u2265 8 / proeftoets = 20)',
   [...OO.filter(o=>(o.vragen||[]).length<8).map(o=>`${o.id}: ${(o.vragen||[]).length} vraag (min 8)`),
    ...EE.filter(e=>(e.vragen||[]).length!==20&&!vrij('9',[e.id])).map(e=>`${e.id}: ${(e.vragen||[]).length} vraag (moet 20 zijn)`)]);
 check('10. theorie ≥1500 karakter', OO.filter(o=>String(o.theorie||'').length<1500).map(o=>`${o.id}: ${String(o.theorie||'').length}b`));
-check('11. index.html bagli', files.filter(f=>!refs.includes('js/data/'+f)).map(f=>'bagli degil: '+f));
+// registerExamen exams.js'te tanimli: ondan ONCE yuklenen sinav dosyasi sessizce kaybolur (2026-12-01: frans 41–80 iki hafta gorunmedi)
+const examsPos=html.search(/<script src="js\/exams\.js/);
+check('11. index.html bagli', [...files.filter(f=>!refs.includes('js/data/'+f)).map(f=>'bagli degil: '+f),
+  ...(examsPos<0?[]:files.filter(f=>{const i=html.indexOf('"js/data/'+f);return i>=0&&i<examsPos&&/registerExamen\(/.test(fs.readFileSync(path.join(base,'js','data',f),'utf8'))}).map(f=>'exams.js\'ten once yukleniyor: '+f))]);
 
 // 12-15: 2026-09-12 denetiminde bulunan, 1-11'in yakalamadigi kusurlar (bkz. tools/README.md)
 const teksten=[];[...OO,...EE].forEach(x=>{const walk=(o,p)=>{if(typeof o==='string')teksten.push({tag:x.id,p,s:o});
