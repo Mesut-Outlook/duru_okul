@@ -1,6 +1,6 @@
 /* AUTO-GEGENEREERD door tools/build_hoofdstukken.js — NIET handmatig bewerken. */
 window.DURU_HOOFDSTUKKEN = {
-  "gegenereerd": "2026-12-01",
+  "gegenereerd": "2026-12-02",
   "jaar": "2026-2027",
   "vakken": {
     "aardrijkskunde": {
@@ -2507,6 +2507,11 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-h3-sch-h1-41": 1,
         "ex-h3-sch-h1-42": 1,
         "ex-h3-sch-h1-43": 1,
+        "ex-h3-sch-h1-61": 1,
+        "ex-h3-sch-h1-62": 1,
+        "ex-h3-sch-h1-63": 1,
+        "ex-h3-sch-h1-64": 1,
+        "ex-h3-sch-h1-65": 1,
         "ex-h3-sch-h2-6": 2,
         "ex-h3-sch-h2-7": 2,
         "ex-h3-sch-h2-8": 2,
@@ -2578,6 +2583,11 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-h3-sch-h2-120": 2,
         "ex-h3-sch-h2-121": 2,
         "ex-h3-sch-h2-122": 2,
+        "ex-h3-sch-h2-123": 2,
+        "ex-h3-sch-h2-124": 2,
+        "ex-h3-sch-h2-125": 2,
+        "ex-h3-sch-h2-126": 2,
+        "ex-h3-sch-h2-127": 2,
         "ex-h3-sch-h3-1": 3,
         "ex-h3-sch-h3-2": 3,
         "ex-h3-sch-h3-3": 3,
@@ -2651,6 +2661,11 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-h3-sch-h1-41": ["Toets 41 — Gemengd 1.1, 1.3 en 1.4 (3)", "2026-10-03", "mix", "mwmmwomwmommimwimmim"],
         "ex-h3-sch-h1-42": ["Toets 42 — Gemengd 1.1, 1.3 en 1.4 (4)", "2026-10-03", "mix", "immowomwwmmimmwmmmmi"],
         "ex-h3-sch-h1-43": ["Toets 43 — Gemengd 1.1, 1.3 en 1.4 (5)", "2026-10-03", "mix", "mmmmmmmmmmwwwwwiiioo"],
+        "ex-h3-sch-h1-61": ["Toets 61 — §1.1 Dichtheid: delen, omrekenen, stap voor stap", "2026-12-02", "1.1", "mmimmiwmiomwwmwmwwmm"],
+        "ex-h3-sch-h1-62": ["Toets 62 — §1.3 Kelvin, Celsius en zuiver of mengsel", "2026-12-02", "1.3", "mmimimmwmoimmwwwmmww"],
+        "ex-h3-sch-h1-63": ["Toets 63 — §1.4 Mengsels: emulsie, suspensie, nevel, rook", "2026-12-02", "1.4", "mmmmwwmimoimwwmmimww"],
+        "ex-h3-sch-h1-64": ["Toets 64 — §1.4 Oplossing, pH en dichtheid", "2026-12-02", "1.4", "mwmwmmwmiomiiwmwmmmw"],
+        "ex-h3-sch-h1-65": ["Toets 65 — Eindtoets H1: alles door elkaar", "2026-12-02", "mix", "mimmwmwmwoiiwmmwmmwm"],
         "ex-h3-sch-h2-6": ["Toets 6 — Begrippentoets H2 (Bouwstenen van stoffen)", "2026-09-23", "begrippen", "mmmmmmmmmmmwwwwiiioo"],
         "ex-h3-sch-h2-7": ["Toets 7 — §2.2 Tabel 2.13 (1)", "2026-09-29", "2.2", "mmmmmmmmmmwwwwwiiioo"],
         "ex-h3-sch-h2-8": ["Toets 8 — §2.2 Tabel 2.13 (2)", "2026-09-29", "2.2", "mmmmmmmmmmwwwwwiiioo"],
@@ -2722,6 +2737,11 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-h3-sch-h2-120": ["Toets 120 — §2.4 Atoomnummer, massagetal en neutronen tellen", "2026-11-29", "2.4", "mmmmmmmmmmwwwwwwiiio"],
         "ex-h3-sch-h2-121": ["Toets 121 — §2.4 Isotopen en notaties", "2026-11-29", "2.4", "mmmmmmmmmmwwwwwwiiio"],
         "ex-h3-sch-h2-122": ["Toets 122 — §2.4 Relatieve atoommassa & eindherhaling §2.4", "2026-11-29", "2.4", "mmmmmmmmmmwwwwwwiiio"],
+        "ex-h3-sch-h2-123": ["Toets 123 — §2.1 Botsende moleculen en modellen", "2026-12-02", "2.1", "mwmwmmwiommmwimwmmiw"],
+        "ex-h3-sch-h2-124": ["Toets 124 — §2.2 Verbinding of niet? Atomen in modellen", "2026-12-02", "2.2", "mwmimwmmwomwmimwmmiw"],
+        "ex-h3-sch-h2-125": ["Toets 125 — §2.3 Uitschrijven, naam en massa", "2026-12-02", "2.3", "mmimowmwimmwmiwmmmww"],
+        "ex-h3-sch-h2-126": ["Toets 126 — §2.4 Neutronen, isotopen en atoommodellen", "2026-12-02", "2.4", "mimwmiwmommiwmwmmmww"],
+        "ex-h3-sch-h2-127": ["Toets 127 — Eindtoets H2: alles door elkaar (3)", "2026-12-02", "mix", "mimwmwmiomwmwimwmmmw"],
         "ex-h3-sch-h3-1": ["Toets 1 — 3.1 Reactiekenmerken", "2026-09-23", "3.1", "mmmmmmmmmmmmwwwwiiio"],
         "ex-h3-sch-h3-2": ["Toets 2 — 3.2 Reactievergelijkingen", "2026-09-23", "3.2", "mmmmmmmmmmmwwwwiiiio"],
         "ex-h3-sch-h3-3": ["Toets 3 — 3.3 Massaverhoudingen", "2026-09-23", "3.3", "mmmmmmmmmmwwwwiiiiio"],
@@ -2787,8 +2807,8 @@ window.DURU_HOOFDSTUKKEN = {
         "sch-h7-begrippen": 7
       },
       "aantalExamens": {
-        "1": 42,
-        "2": 72,
+        "1": 47,
+        "2": 77,
         "3": 5,
         "4": 6,
         "5": 6,
@@ -2970,7 +2990,17 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-wiskunde-herkansing-h3-6": 91,
         "ex-wiskunde-herkansing-h3-7": 91,
         "ex-wiskunde-herkansing-h3-8": 91,
-        "ex-wiskunde-herkansing-h3-9": 91
+        "ex-wiskunde-herkansing-h3-9": 91,
+        "ex-wiskunde-herkansing-h3-10": 91,
+        "ex-wiskunde-herkansing-h3-11": 91,
+        "ex-wiskunde-herkansing-h3-12": 91,
+        "ex-wiskunde-herkansing-h3-13": 91,
+        "ex-wiskunde-herkansing-h3-14": 91,
+        "ex-wiskunde-herkansing-h3-15": 91,
+        "ex-wiskunde-herkansing-h3-16": 91,
+        "ex-wiskunde-herkansing-h3-17": 91,
+        "ex-wiskunde-herkansing-h3-18": 91,
+        "ex-wiskunde-herkansing-h3-19": 91
       },
       "examenInfo": {
         "ex-wiskunde-h2-1": ["Proeftoets 1 — Verhoudingstabel & Cirkeldiagram", "2026-07-21", "", "mmmmmmmmmmwwwwiiiioo"],
@@ -3112,7 +3142,17 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-wiskunde-herkansing-h3-6": ["Herkansing H3 · Vraag 6 — De top van een parabool", "2026-11-29", "6", "iimmiiiiii"],
         "ex-wiskunde-herkansing-h3-7": ["Herkansing H3 · Vraag 7 — Nulpunten door ontbinden (tunnel)", "2026-11-29", "7", "iiiimmiiii"],
         "ex-wiskunde-herkansing-h3-8": ["Herkansing H3 · Vraag 8 — Toepassing: de brug", "2026-11-29", "8", "iiiiiimiiw"],
-        "ex-wiskunde-herkansing-h3-9": ["Herkansing H3 · Vraag 9 — Tabel maken en parabool tekenen", "2026-11-29", "9", "iiiiiiwwmw"]
+        "ex-wiskunde-herkansing-h3-9": ["Herkansing H3 · Vraag 9 — Tabel maken en parabool tekenen", "2026-11-29", "9", "iiiiiiwwmw"],
+        "ex-wiskunde-herkansing-h3-10": ["Herkansing H3 · Gemengd 1 — alle toetsvragen", "2026-12-02", "mix", "wiiiiwmiwiiiiiwimmiw"],
+        "ex-wiskunde-herkansing-h3-11": ["Herkansing H3 · Gemengd 2 — alle toetsvragen", "2026-12-02", "mix", "iimiimwwmwiiiimmmmmi"],
+        "ex-wiskunde-herkansing-h3-12": ["Herkansing H3 · Gemengd 3 — alle toetsvragen", "2026-12-02", "mix", "iiwiimwwimmimimmimwi"],
+        "ex-wiskunde-herkansing-h3-13": ["Herkansing H3 · Gemengd 4 — alle toetsvragen", "2026-12-02", "mix", "iiiiimwwimmmiimwimww"],
+        "ex-wiskunde-herkansing-h3-14": ["Herkansing H3 · Gemengd 5 — alle toetsvragen", "2026-12-02", "mix", "imiiiiiimiiimimmimwi"],
+        "ex-wiskunde-herkansing-h3-15": ["Herkansing H3 · Gemengd 6 — alle toetsvragen", "2026-12-02", "mix", "wimmiiiiimiimiiwmiiw"],
+        "ex-wiskunde-herkansing-h3-16": ["Herkansing H3 · Gemengd 7 — alle toetsvragen", "2026-12-02", "mix", "iiwiimmiiimiiiimmmwi"],
+        "ex-wiskunde-herkansing-h3-17": ["Herkansing H3 · Gemengd 8 — alle toetsvragen", "2026-12-02", "mix", "miiimiimmwimiiwmimii"],
+        "ex-wiskunde-herkansing-h3-18": ["Herkansing H3 · Gemengd 9 — alle toetsvragen", "2026-12-02", "mix", "wiiiiiimiiimiiwiwiii"],
+        "ex-wiskunde-herkansing-h3-19": ["Herkansing H3 · Gemengd 10 — alle toetsvragen", "2026-12-02", "mix", "iiimmmwiiwmiiiwmmiii"]
       },
       "onderwerpHoofdstuk": {
         "h1-begrippen": 1,
@@ -3132,7 +3172,7 @@ window.DURU_HOOFDSTUKKEN = {
         "1": 70,
         "2": 51,
         "90": 10,
-        "91": 9
+        "91": 19
       },
       "aantalOnderwerpen": {
         "1": 1,
