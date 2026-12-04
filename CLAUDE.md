@@ -169,71 +169,13 @@ browser-back (`history.pushState` + `popstate`). Kapalıyken iframe `src` = `abo
 2. **SVG ring:** iframe içinde Safari'de `<linearGradient url(#..)>` bozulur; tüm ilerleme
    çemberleri `engine.js`/`exams.js`'de solid tema rengi (`stroke="var(--paars)"`) kullanır.
 
-## Skor kayıt hattı (server.py) — v2, 2026-09-04
-`scores.json` **append-only anlık görüntü kütüğüydü**: motor her cevapta `setItem` → interceptor
-tüm bloğu POST → `server.py` dosyanın tamamını yeniden yazıyordu. 723 kayıt / 7 anahtar = 27 MB,
-ve her cevap tüm dosyayı okuyup yazıyordu. Şimdi:
-- **`scores.json` = `{"version":2,"keys":{<anahtar>: <kayıt>}}`** — anahtar başına tek kayıt.
-  Gelen veri **birleştirilir** (`history` union'ı, `attemptId` üzerinden) → `restoreScores()`'un
-  kurtarma davranışı korunur, dosya büyümez. **27,3 MB → 0,58 MB, sıfır poging kaybı.**
-- **`events.jsonl`** — yeni poging başına bir satır (~100 B), append-only, parse gerekmez.
-- **`GET /api/score` hâlâ liste döner** (`list(keys.values())`) — `js/landing.js → restoreScores(data)`
-  dizi beklediği için sözleşme değişmedi.
-- v1 liste formatı **ilk okumada otomatik göç eder**, önce `scores_v1_backup_<tarih>.json` yazılır.
-- **İstemci tarafı debounce**: `js/landing.js → queueScoreSync()` anahtar başına 2 sn sessizlikten
-  sonra gönderir (sınav başına ~20 POST → 1). Sekme kapanırken `pagehide`/`visibilitychange`'de
-  `sendBeacon` ile flush edilir, veri kaybolmaz.
-
-## ⚠️ Bulut senkron & birleştirme değişmezi (2026-09-20 veri kaybı)
-**Değişmez: BİRLEŞTİRME BÜYÜYEBİLİR, ASLA KÜÇÜLEMEZ.** Duru'nun geçmişi yalnızca eklenir.
-Bir senkron yolu bir anahtarı küçültüyorsa o bir hatadır, çakışma çözümü değildir.
-
-2026-09-20'de 865 XP → 95 ve 5 → 1 madalya (natuurkunde) ile dört derste 199 poging kayboldu.
-Üç kusur üst üste bindi:
-1. **`js/landing.js → restoreScores()` yereli okumuyordu.** `newVal`'i yalnız gelen paketten
-   kurup `localStorage`'ı eziyordu; yalnızca yerelde olan XP/madalya/history siliniyordu.
-   Artık yereldeki değer de bir **birleştirme kaynağı** (`bronnen = data.concat([lokaal])`).
-2. **`window.restoreScores` hiç export edilmemişti**, bu yüzden `js/cloud_sync.js →
-   mergeRemoteData` her zaman kendi yedek tepesine düşüyordu: `setItem(targetKey, remoteVal)`
-   — sıfır birleştirme, kör üzerine yazma, **20 saniyede bir**. Asıl yıkıcı buydu.
-   Artık export ediliyor; merger yoksa pull **hiçbir şey yazmaz**.
-3. **Tek paylaşımlı Firebase düğümü + PUT** (`/scores.json`) = tüm cihaz ve kullanıcılar arasında
-   "son yazan kazanır"; üstelik `exportLocalDataPayload` mantıksal anahtarı **tüm `user_*`
-   önekleri arasında** tekilleştirdiği için baba'nın küçük kopyası Duru'nunki yerine yükleniyordu.
-   Artık her kullanıcı **kendi düğümüne** yazar (`/scores_v2/<user>.json`) ve yalnız **kendi**
-   öneki export edilir. Eski `/scores.json` yalnızca **okunur** (göç için).
-
-4. **Push de tam-değiştirmeydi.** `pushToCloud` yereli olduğu gibi PUT ediyordu; fakir bir
-   `localStorage` bulutu soyabiliyordu. 2026-09-21 09:00'da onarılmış `scores_v2/baba` düğümü
-   tam böyle yeniden 95 XP / 1 madalyaya düştü — pull başarısız olsa bile push devam ediyordu.
-   Artık push **önce okur, birleştirir, sonra yazar**; okuyamazsa veya merger yoksa **yazmaz**.
-
-5. **`server.py → voeg_samen()` de aynı hatayı taşıyordu.** Sınav geçmişini birleştiriyor ama
-   ilerleme anahtarlarında (xp/badges/pogingen) "son yazan kazanır" uyguluyordu — yani yerel
-   sunucu yedeği de küçülebilirdi. Tam da kurtarmayı çıkardığımız dosya. Artık o da
-   büyüyen-birleştirme yapıyor (`tools/test_server_merge.py`, 15 kontrol).
-
-6. **Pull → push geri besleme döngüsü.** `pullFromCloud` her turda
-   `duru_cloud_last_sync`'i yazıyordu; `setItem` override'ı bunu `duru_`ile başlayan
-   bir anahtar görüp push tetikliyordu → pull → yine last_sync → … Açık her sekme,
-   hiçbir şey değişmese bile 20 sn'de bir GET+PUT üretiyordu. Artık `NIET_SYNCEN`
-   listesindeki anahtarlar ne push tetikler ne de buluta gider (liste
-   `window.CloudSync.NIET_SYNCEN`'den paylaşılır) — yalnız gerçek sonuçlar senkronlanır.
-
-**Tek merger, iki yön:** `js/landing.js → mergeScoreItems()` saf bir fonksiyon (hiçbir şey yazmaz),
-`window.DURU_MERGE` olarak dışa açılır. `restoreScores()` onu yerel değeri de kaynak koyarak
-okuma yönünde, `cloud_sync.js → pushToCloud` yazma yönünde kullanır. Yeni bir senkron yolu
-eklerken bu fonksiyonu kullan — ikinci bir birleştirme mantığı yazma.
-
-- **Regresyon testleri — senkron/merge koduna dokunan her değişiklikten sonra ikisini de çalıştır:**
-  `node tools/test_score_merge.js` (20 kontrol, veli okuma yolu dahil; fonksiyonları `landing.js`'ten olduğu gibi kesip
-  sahte `localStorage`'da çalıştırır) **ve** `python3 tools/test_server_merge.py` (15 kontrol).
-  Onarım öncesi kodda ikisi de kırmızı.
-- Kurtarma seti: `scores_rescue_20260920.json` (gitignore'da) — tarayıcı localStorage (duru+baba),
-  4 Eylül sunucu anlık görüntüsü, Haziran v1 kütüğü ve bulutun **birleşimi**; 26 anahtar.
-- **Ders notu:** yukarıdaki "v2" bölümü *sunucunun* birleştirdiğini söylüyordu ve bu doğruydu —
-  ama istemci tarafı birleştirmiyordu. "Veri birleştirilir" yazan bir doküman, hangi katmanın
-  birleştirdiğini söylemiyorsa yanlış güven verir.
+## ⚠️ Skor kaydı & bulut senkronu — değişmez
+**BİRLEŞTİRME BÜYÜYEBİLİR, ASLA KÜÇÜLEMEZ.** Duru'nun geçmişi yalnızca eklenir; bir senkron yolu bir anahtarı küçültüyorsa
+o bir hatadır (2026-09-20: 865 XP, 4 madalya, 199 poging kayboldu). **Tek merger:** `js/landing.js → mergeScoreItems()`
+(`window.DURU_MERGE`); ikinci bir birleştirme mantığı yazma. Senkron/merge koduna dokunduktan sonra ikisini de çalıştır:
+`node tools/test_score_merge.js` ve `python3 tools/test_server_merge.py`.
+**`server.py`, `js/landing.js` (restoreScores/setItem/queueScoreSync), `js/cloud_sync.js`, `scores.json` veya Firebase
+`scores_v2`'ye dokunmadan önce `skor-senkron` skill'ini oku** (v2 kayıt biçimi, 6 kusur, kurtarma seti).
 
 ## Git
 `user.name=Mesut-Outlook`, `user.email=ozdemirmesut@gmail.com`. Commit-trailer:

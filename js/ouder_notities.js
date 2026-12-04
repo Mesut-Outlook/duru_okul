@@ -6,11 +6,11 @@
    zodra ze opgelost zijn — dit is een momentopname, geen logboek.
    ========================================================= */
 window.DURU_OUDER_NOTITIES = {
-  wiskunde: { datum: "2026-11-20", punten: [
-    { ernst: "hoog", tekst: "Bağlamlı parabol sorularını (sulama, top, tünel: başlangıç yüksekliği, cm, en yüksek nokta) neredeyse hep boş bırakıyor (%81–96)." },
-    { ernst: "mid", tekst: "Tepe noktası verilen parabolün formülünü seçerken b'nin işaretini ve c = y-kesişimini karıştırıyor (%46)." },
-    { ernst: "mid", tekst: "Üstel büyümede zaman birimi dönüşümünde (aylık ↔ yıllık) hata yapıyor (%48)." },
-    { ernst: "info", tekst: "8 Kasım'dan beri wiskunde çalışılmadı. Yeni karışık testler 129–131: her testin ilk 3 sorusu bağlamlı parabol (başlangıç yüksekliği, cm, en yüksek nokta; küçük adımlarla), sonra 8 soru H2, 7 soru H1, 2 soru statistiek tekrarı." }
+  wiskunde: { datum: "2026-12-04", punten: [
+    { ernst: "hoog", tekst: "Herkansing H3: parantez açma sorularını (ör. (x + 2)(x − 5), 2(x − 3)(x + 1)) çoğunlukla boş bırakıyor (%40). Tünel/sıfır noktalarından tepe noktası bulmak da genelde boş." },
+    { ernst: "mid", tekst: "Üstel büyümede geriye hesaplarken (önceki saat/yıl) bölme yerine çarpıyor veya virgülü kaydırıyor (1067 yerine 10667); %-azalmada büyüme çarpanını 1,12 yerine 0,88 almalı." },
+    { ernst: "mid", tekst: "Tepe noktası (−2, 3) olan parabolde formülün işaretini ters seçiyor; x_tepe = −b/2a'da işaret hatası; yerine koymada sabit terimin işareti (4p − 1 → −3)." },
+    { ernst: "info", tekst: "Herkansing karışık testler 141–150'nin hepsi çözüldü (ort. %76). Yeni testler 151–160: ilk 6 soru küçük adımlarla parantez açma + sıfır noktalarının ortası + tünel, sonra yanlış yaptığı tipler, diğer konular ve tekrar." }
   ] },
   nederlands: { datum: "2026-11-20", punten: [
     { ernst: "hoog", tekst: "Samentrekking’de voorwaarts/achterwaarts'ı sistematik olarak ters yapıyor (son 10 testte 11 kez): kelimenin durduğu yere değil boşluğun yerine bakıyor." },
