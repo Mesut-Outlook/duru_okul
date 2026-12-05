@@ -33,6 +33,13 @@
       beschrijving: "Hoofdstuk 2 van het HAVO 3-boek: parabolen. Oefenstof en proeftoetsen volgen."
     },
     {
+      nr: 3,
+      titel: "Vlakke figuren",
+      icoon: "📐",
+      kleur: "#0891b2",
+      beschrijving: "§3.1 F-hoeken en Z-hoeken (trapezium), §3.2 Spiegelen in een lijn en een punt, §3.3 Driehoek tekenen (scherp- en stomphoekig), §3.4 Gelijkvormige driehoeken en §3.5 Rekenen met gelijkvormigheid (factor, oppervlakte × k²)."
+    },
+    {
       // Herhaling van MAVO 2 (geen hoofdstuk uit het HAVO 3-boek). nr 90 = alleen een sleutel;
       // overal getoond als `label`. Duru heeft deze toetsen gemaakt → ids/inhoud blijven.
       nr: 90,
