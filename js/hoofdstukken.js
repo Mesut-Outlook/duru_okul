@@ -2015,7 +2015,28 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-h3-natuurkunde-119": 1,
         "ex-h3-natuurkunde-120": 1,
         "ex-h3-natuurkunde-121": 1,
-        "ex-h3-natuurkunde-122": 1
+        "ex-h3-natuurkunde-122": 1,
+        "ex-h3-natuurkunde-123": 8,
+        "ex-h3-natuurkunde-124": 8,
+        "ex-h3-natuurkunde-125": 8,
+        "ex-h3-natuurkunde-126": 8,
+        "ex-h3-natuurkunde-127": 8,
+        "ex-h3-natuurkunde-128": 8,
+        "ex-h3-natuurkunde-129": 8,
+        "ex-h3-natuurkunde-130": 8,
+        "ex-h3-natuurkunde-131": 8,
+        "ex-h3-natuurkunde-132": 8,
+        "ex-h3-natuurkunde-133": 8,
+        "ex-h3-natuurkunde-134": 8,
+        "ex-h3-natuurkunde-135": 8,
+        "ex-h3-natuurkunde-136": 8,
+        "ex-h3-natuurkunde-137": 8,
+        "ex-h3-natuurkunde-138": 8,
+        "ex-h3-natuurkunde-139": 8,
+        "ex-h3-natuurkunde-140": 8,
+        "ex-h3-natuurkunde-141": 8,
+        "ex-h3-natuurkunde-142": 8,
+        "ex-h3-natuurkunde-143": 8
       },
       "examenInfo": {
         "ex-h3-natuurkunde-1": ["Toets 1 — Krachten, Resulterende Kracht & Bewegingssoorten", "2026-07-21", "mix", "mmwimimwmimwmimwmioo"],
@@ -2139,7 +2160,28 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-h3-natuurkunde-119": ["Toets 119 — Proefwerk H1 (oefenen zoals het echt is) — E", "2026-11-15", "eind", "iiwmiiiimmmiiiiimimo"],
         "ex-h3-natuurkunde-120": ["Toets 120 — Gemengd H1 (A)", "2026-11-20", "mix", "iwimimwiimwmmiiwiimo"],
         "ex-h3-natuurkunde-121": ["Toets 121 — Gemengd H1 (B)", "2026-11-20", "mix", "moiimiwmiwmiiimmwmiw"],
-        "ex-h3-natuurkunde-122": ["Toets 122 — Gemengd H1 (C)", "2026-11-20", "mix", "iwmmiwmmimwmiwwiimio"]
+        "ex-h3-natuurkunde-122": ["Toets 122 — Gemengd H1 (C)", "2026-11-20", "mix", "iwmmiwmmimwmiwwiimio"],
+        "ex-h3-natuurkunde-123": ["Toets 123 — §8.1 Hefbomen — Toets A", "2026-12-05", "8.1", "iwmwmimwmmwimmmmwowm"],
+        "ex-h3-natuurkunde-124": ["Toets 124 — §8.1 Hefbomen — Toets B", "2026-12-05", "8.1", "immimmwwmwmmwmwoiwmm"],
+        "ex-h3-natuurkunde-125": ["Toets 125 — §8.1 Hefbomen — Toets C", "2026-12-05", "8.1", "mwowmmwwmmimmimimmww"],
+        "ex-h3-natuurkunde-126": ["Toets 126 — §8.1 Hefbomen — Toets D", "2026-12-05", "8.1", "mwomwwimmwwmmmimmimw"],
+        "ex-h3-natuurkunde-127": ["Toets 127 — §8.1 Hefbomen — Toets E", "2026-12-05", "8.1", "mmwmmimmmwwwmiiwmmwo"],
+        "ex-h3-natuurkunde-128": ["Toets 128 — §8.1 Hefbomen — Toets F", "2026-12-05", "8.1", "mmmmwmoiimmmmwwwiwmw"],
+        "ex-h3-natuurkunde-129": ["Toets 129 — §8.1 Hefbomen — Toets G", "2026-12-05", "8.1", "mwmmmwimommwmiwmwwim"],
+        "ex-h3-natuurkunde-130": ["Toets 130 — §8.1 Hefbomen — Toets H", "2026-12-05", "8.1", "miwmmwiimwwommwmwmmm"],
+        "ex-h3-natuurkunde-131": ["Toets 131 — §8.1 Hefbomen — Toets I", "2026-12-05", "8.1", "wmmiwmwiwwmmmmoiwmmm"],
+        "ex-h3-natuurkunde-132": ["Toets 132 — §8.1 Hefbomen — Toets J", "2026-12-05", "8.1", "wmwmmmmoiiwmmwmmmwiw"],
+        "ex-h3-natuurkunde-133": ["Toets 133 — §8.2 Rekenen aan hefbomen — Toets A", "2026-12-05", "8.2", "mmmwwwwwmmmowimmimim"],
+        "ex-h3-natuurkunde-134": ["Toets 134 — §8.2 Rekenen aan hefbomen — Toets B", "2026-12-05", "8.2", "wmowiimmwwwmmmimmwmm"],
+        "ex-h3-natuurkunde-135": ["Toets 135 — §8.2 Rekenen aan hefbomen — Toets C", "2026-12-05", "8.2", "wimmwiowwmmmwmimmmwm"],
+        "ex-h3-natuurkunde-136": ["Toets 136 — §8.2 Rekenen aan hefbomen — Toets D", "2026-12-05", "8.2", "mwmmwmimommwwmmwimwi"],
+        "ex-h3-natuurkunde-137": ["Toets 137 — §8.2 Rekenen aan hefbomen — Toets E", "2026-12-05", "8.2", "moimwmmwwmwiwimmmmmw"],
+        "ex-h3-natuurkunde-138": ["Toets 138 — §8.2 Rekenen aan hefbomen — Toets F", "2026-12-05", "8.2", "wmwiiwmmwmmwmommmmwi"],
+        "ex-h3-natuurkunde-139": ["Toets 139 — §8.2 Rekenen aan hefbomen — Toets G", "2026-12-05", "8.2", "wmmmoimwmmmiwwmwimmw"],
+        "ex-h3-natuurkunde-140": ["Toets 140 — §8.2 Rekenen aan hefbomen — Toets H", "2026-12-05", "8.2", "mowwmmwmmimmiwwimwmm"],
+        "ex-h3-natuurkunde-141": ["Toets 141 — §8.2 Rekenen aan hefbomen — Toets I", "2026-12-05", "8.2", "mwimwmiwmwmmmmwmiwmo"],
+        "ex-h3-natuurkunde-142": ["Toets 142 — §8.2 Rekenen aan hefbomen — Toets J", "2026-12-05", "8.2", "wwmwiwwommmmmmwimmim"],
+        "ex-h3-natuurkunde-143": ["Toets 143 — Begrippentoets §8.1–§8.2 Hefbomen", "2026-12-05", "8.0", "mmmmmmmmmmwwwwwiiioo"]
       },
       "onderwerpHoofdstuk": {
         "h1-1-kracht-beweging": 1,
@@ -2185,7 +2227,8 @@ window.DURU_HOOFDSTUKKEN = {
         "h8-2-rekenen-hefbomen": 8,
         "h8-3-overbrengingen": 8,
         "h8-4-druk": 8,
-        "h8-5-vloeistofdruk": 8
+        "h8-5-vloeistofdruk": 8,
+        "h8-begrippen": 8
       },
       "aantalExamens": {
         "1": 84,
@@ -2195,7 +2238,7 @@ window.DURU_HOOFDSTUKKEN = {
         "5": 6,
         "6": 6,
         "7": 6,
-        "8": 5
+        "8": 26
       },
       "aantalOnderwerpen": {
         "1": 6,
@@ -2205,7 +2248,7 @@ window.DURU_HOOFDSTUKKEN = {
         "5": 6,
         "6": 6,
         "7": 6,
-        "8": 5
+        "8": 6
       }
     },
     "nederlands": {
