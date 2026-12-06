@@ -3179,7 +3179,12 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-wiskunde-vlakke-35-8": 3,
         "ex-wiskunde-vlakke-35-9": 3,
         "ex-wiskunde-vlakke-35-10": 3,
-        "ex-wiskunde-vlakke-begrippen-1": 3
+        "ex-wiskunde-vlakke-begrippen-1": 3,
+        "ex-wiskunde-herkansing-h3-30": 91,
+        "ex-wiskunde-herkansing-h3-31": 91,
+        "ex-wiskunde-herkansing-h3-32": 91,
+        "ex-wiskunde-herkansing-h3-33": 91,
+        "ex-wiskunde-herkansing-h3-34": 91
       },
       "examenInfo": {
         "ex-wiskunde-h2-1": ["Proeftoets 1 — Verhoudingstabel & Cirkeldiagram", "2026-07-21", "", "mmmmmmmmmmwwwwiiiioo"],
@@ -3392,7 +3397,12 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-wiskunde-vlakke-35-8": ["Proeftoets 208 — §3.5 Rekenen met gelijkvormigheid (8/10, toetsniveau)", "2026-12-05", "3.5", "iimiiwiimimwmimmwiwi"],
         "ex-wiskunde-vlakke-35-9": ["Proeftoets 209 — §3.5 Rekenen met gelijkvormigheid (9/10, eindniveau)", "2026-12-05", "3.5", "iiwiwiiwmmiiimmmmiiw"],
         "ex-wiskunde-vlakke-35-10": ["Proeftoets 210 — §3.5 Rekenen met gelijkvormigheid (10/10, eindniveau)", "2026-12-05", "3.5", "mimiwwwimiimiiiwiimm"],
-        "ex-wiskunde-vlakke-begrippen-1": ["Proeftoets 211 — Begrippentoets H3 Vlakke figuren", "2026-12-05", "begrippen", "mmmmmmmmmmmmiiwwwwww"]
+        "ex-wiskunde-vlakke-begrippen-1": ["Proeftoets 211 — Begrippentoets H3 Vlakke figuren", "2026-12-05", "begrippen", "mmmmmmmmmmmmiiwwwwww"],
+        "ex-wiskunde-herkansing-h3-30": ["Herkansing H3 · Stap voor stap 1 — brug, tunnel, top", "2026-12-05", "mix", "iiiiimiiiiiwimmiiiii"],
+        "ex-wiskunde-herkansing-h3-31": ["Herkansing H3 · Stap voor stap 2 — brug, tunnel, top", "2026-12-05", "mix", "iiiiimiwimmiimiiiimi"],
+        "ex-wiskunde-herkansing-h3-32": ["Herkansing H3 · Stap voor stap 3 — brug, tunnel, top", "2026-12-05", "mix", "iiiiimmiiiimiiiiiiii"],
+        "ex-wiskunde-herkansing-h3-33": ["Herkansing H3 · Stap voor stap 4 — brug, tunnel, top", "2026-12-05", "mix", "iiiiimmmmmiiiiiiwiii"],
+        "ex-wiskunde-herkansing-h3-34": ["Herkansing H3 · Stap voor stap 5 — brug, tunnel, top", "2026-12-05", "mix", "iiiiimimiimwmiiiiimi"]
       },
       "onderwerpHoofdstuk": {
         "h1-begrippen": 1,
@@ -3414,7 +3424,7 @@ window.DURU_HOOFDSTUKKEN = {
         "2": 51,
         "3": 51,
         "90": 10,
-        "91": 29
+        "91": 34
       },
       "aantalOnderwerpen": {
         "1": 1,
