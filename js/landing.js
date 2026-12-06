@@ -84,6 +84,60 @@ var originalGetItem = window.Storage.prototype.getItem;
 var originalSetItem = window.Storage.prototype.setItem;
 var originalRemoveItem = window.Storage.prototype.removeItem;
 
+/* ── Opslag vol (2026-12-06) ──────────────────────────────────────────
+   Duru's iPad (Safari, ±5 MB per origin; mesut-outlook.github.io wordt gedeeld met
+   andere Pages-projecten) schreef twee scheikunde-pogingen niet weg: de motoren
+   doen try { setItem } catch {} en tonen tóch het cijfer. Alle schrijfacties gaan
+   hierlangs. Bij QuotaExceeded: eerst alleen lokale KOPIEËN weg (andere gebruikers,
+   voorvoegselloze duplicaten van eigen sleutels — die staan in de cloud), dan opnieuw.
+   Lukt het nog niet: zichtbare melding + grootste sleutels (diagnose). De eigen
+   user_<actief>_*-gegevens worden nooit aangeraakt (groeien, nooit krimpen). */
+function isOpslagVol(e) {
+  return e && (e.name === 'QuotaExceededError' || e.name === 'NS_ERROR_DOM_QUOTA_REACHED' || e.code === 22 || e.code === 1014);
+}
+function ruimKopieenOp(storage) {
+  var actief = getActiveUser(), weg = [];
+  if (!actief) return weg;
+  var eigen = 'user_' + actief + '_';
+  for (var i = 0; i < storage.length; i++) {
+    var k = storage.key(i);
+    if (!k) continue;
+    var andereGebruiker = k.indexOf('user_') === 0 && k.indexOf(eigen) !== 0;
+    var duplicaat = k.indexOf('duru_') === 0 && originalGetItem.call(storage, eigen + k) !== null;
+    if (andereGebruiker || duplicaat) weg.push(k);
+  }
+  weg.forEach(function (k) { originalRemoveItem.call(storage, k); });
+  return weg;
+}
+function meldOpslagVol(storage) {
+  try {
+    var lijst = [];
+    for (var i = 0; i < storage.length; i++) { var k = storage.key(i); lijst.push([k, (originalGetItem.call(storage, k) || '').length]); }
+    lijst.sort(function (a, b) { return b[1] - a[1]; });
+    var totaal = lijst.reduce(function (s, x) { return s + x[1] + x[0].length; }, 0);
+    var el = document.getElementById('opslag-vol') || document.createElement('div');
+    el.id = 'opslag-vol';
+    el.setAttribute('role', 'alert');
+    el.style.cssText = 'position:fixed;left:12px;right:12px;bottom:12px;z-index:99999;background:#b91c1c;color:#fff;padding:14px 16px;border-radius:12px;font:15px/1.4 system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.3)';
+    el.innerHTML = '<b>⚠️ Je resultaat is NIET opgeslagen.</b> De opslag van deze browser is vol. Laat dit aan papa zien.' +
+      '<div style="font-size:12px;opacity:.85;margin-top:6px">totaal ' + totaal + ' tekens · ' +
+      lijst.slice(0, 6).map(function (x) { return x[0] + ' ' + x[1]; }).join(' · ') + '</div>' +
+      '<button type="button" style="margin-top:8px;background:#fff;color:#b91c1c;border:0;border-radius:8px;padding:6px 12px;font-weight:600">Sluiten</button>';
+    el.querySelector('button').onclick = function () { el.remove(); };
+    document.body.appendChild(el);
+  } catch (e) { /* melding mag nooit zelf iets breken */ }
+}
+function veiligSchrijven(storage, key, value) {
+  try { originalSetItem.call(storage, key, value); return; }
+  catch (e) {
+    if (!isOpslagVol(e)) throw e;
+    var weg = ruimKopieenOp(storage);
+    console.warn('Opslag vol bij ' + key + '; kopieën verwijderd:', weg);
+    try { originalSetItem.call(storage, key, value); return; }
+    catch (e2) { meldOpslagVol(storage); throw e2; }
+  }
+}
+
 window.Storage.prototype.getItem = function(key) {
   var prefixedKey = getPrefixedKey(key);
   return originalGetItem.call(this, prefixedKey);
@@ -96,7 +150,7 @@ window.Storage.prototype.getItem = function(key) {
    veranderd was. Alleen echte resultaten mogen synchroniseren. */
 window.Storage.prototype.setItem = function(key, value) {
   var prefixedKey = getPrefixedKey(key);
-  originalSetItem.call(this, prefixedKey, value);
+  veiligSchrijven(this, prefixedKey, value);
   if (key && (key.indexOf('duru_') === 0 || key.indexOf('begrijpend_lezen_') === 0)) {
     var nietSyncen = (window.CloudSync && window.CloudSync.NIET_SYNCEN) || [
       'duru_active_user', 'duru_users', 'duru_backup_imported', 'duru_encrypted_backup',
@@ -1722,7 +1776,7 @@ document.addEventListener('DOMContentLoaded', function() {
         // Override setItem with sync logic
         win.Storage.prototype.setItem = function(key, value) {
           var prefixedKey = getPrefixedKey(key);
-          originalSetItem.call(this, prefixedKey, value);
+          veiligSchrijven(this, prefixedKey, value);
           
           if (isGitHubPages) return;
           
