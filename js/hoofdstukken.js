@@ -2036,7 +2036,17 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-h3-natuurkunde-140": 8,
         "ex-h3-natuurkunde-141": 8,
         "ex-h3-natuurkunde-142": 8,
-        "ex-h3-natuurkunde-143": 8
+        "ex-h3-natuurkunde-143": 8,
+        "ex-h3-natuurkunde-144": 8,
+        "ex-h3-natuurkunde-145": 8,
+        "ex-h3-natuurkunde-146": 8,
+        "ex-h3-natuurkunde-147": 8,
+        "ex-h3-natuurkunde-148": 8,
+        "ex-h3-natuurkunde-149": 8,
+        "ex-h3-natuurkunde-150": 8,
+        "ex-h3-natuurkunde-151": 8,
+        "ex-h3-natuurkunde-152": 8,
+        "ex-h3-natuurkunde-153": 8
       },
       "examenInfo": {
         "ex-h3-natuurkunde-1": ["Toets 1 — Krachten, Resulterende Kracht & Bewegingssoorten", "2026-07-21", "mix", "mmwimimwmimwmimwmioo"],
@@ -2181,7 +2191,17 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-h3-natuurkunde-140": ["Toets 140 — §8.2 Rekenen aan hefbomen — Toets H", "2026-12-05", "8.2", "mowwmmwmmimmiwwimwmm"],
         "ex-h3-natuurkunde-141": ["Toets 141 — §8.2 Rekenen aan hefbomen — Toets I", "2026-12-05", "8.2", "mwimwmiwmwmmmmwmiwmo"],
         "ex-h3-natuurkunde-142": ["Toets 142 — §8.2 Rekenen aan hefbomen — Toets J", "2026-12-05", "8.2", "wwmwiwwommmmmmwimmim"],
-        "ex-h3-natuurkunde-143": ["Toets 143 — Begrippentoets §8.1–§8.2 Hefbomen", "2026-12-05", "8.0", "mmmmmmmmmmwwwwwiiioo"]
+        "ex-h3-natuurkunde-143": ["Toets 143 — Begrippentoets §8.1–§8.2 Hefbomen", "2026-12-05", "8.0", "mmmmmmmmmmwwwwwiiioo"],
+        "ex-h3-natuurkunde-144": ["Toets 144 — Oefen SO §8.1 + §8.2 — Toets A", "2026-12-07", "mix", "mmwwwmmimmiimmmmwwwo"],
+        "ex-h3-natuurkunde-145": ["Toets 145 — Oefen SO §8.1 + §8.2 — Toets B", "2026-12-07", "mix", "mmwwwmmimmiimmmmwwwo"],
+        "ex-h3-natuurkunde-146": ["Toets 146 — Oefen SO §8.1 + §8.2 — Toets C", "2026-12-07", "mix", "mmwwwmmimmiimmmmwwwo"],
+        "ex-h3-natuurkunde-147": ["Toets 147 — Oefen SO §8.1 + §8.2 — Toets D", "2026-12-07", "mix", "mmwwwmmimmiimmmmwwwo"],
+        "ex-h3-natuurkunde-148": ["Toets 148 — Oefen SO §8.1 + §8.2 — Toets E", "2026-12-07", "mix", "mmwwwmmimmiimmmmwwwo"],
+        "ex-h3-natuurkunde-149": ["Toets 149 — Oefen SO §8.1 + §8.2 — Toets F", "2026-12-07", "mix", "mmwwwmmimmiimmmmwwwo"],
+        "ex-h3-natuurkunde-150": ["Toets 150 — Oefen SO §8.1 + §8.2 — Toets G", "2026-12-07", "mix", "mmwwwmmimmiimmmmwwwo"],
+        "ex-h3-natuurkunde-151": ["Toets 151 — Oefen SO §8.1 + §8.2 — Toets H", "2026-12-07", "mix", "mmwwwmmimmiimmmmwwwo"],
+        "ex-h3-natuurkunde-152": ["Toets 152 — Oefen SO §8.1 + §8.2 — Toets I", "2026-12-07", "mix", "mmwwwmmimmiimmmmwwwo"],
+        "ex-h3-natuurkunde-153": ["Toets 153 — Oefen SO §8.1 + §8.2 — Toets J", "2026-12-07", "mix", "mmwwwmmimmiimmmmwwwo"]
       },
       "onderwerpHoofdstuk": {
         "h1-1-kracht-beweging": 1,
@@ -2238,7 +2258,7 @@ window.DURU_HOOFDSTUKKEN = {
         "5": 6,
         "6": 6,
         "7": 6,
-        "8": 26
+        "8": 36
       },
       "aantalOnderwerpen": {
         "1": 6,
