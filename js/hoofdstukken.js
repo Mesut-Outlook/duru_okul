@@ -1,6 +1,6 @@
 /* AUTO-GEGENEREERD door tools/build_hoofdstukken.js — NIET handmatig bewerken. */
 window.DURU_HOOFDSTUKKEN = {
-  "gegenereerd": "2026-12-05",
+  "gegenereerd": "2026-12-07",
   "jaar": "2026-2027",
   "vakken": {
     "aardrijkskunde": {
@@ -2656,6 +2656,11 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-h3-sch-h2-155": 2,
         "ex-h3-sch-h2-156": 2,
         "ex-h3-sch-h2-157": 2,
+        "ex-h3-sch-h2-158": 2,
+        "ex-h3-sch-h2-159": 2,
+        "ex-h3-sch-h2-160": 2,
+        "ex-h3-sch-h2-161": 2,
+        "ex-h3-sch-h2-162": 2,
         "ex-h3-sch-h3-1": 3,
         "ex-h3-sch-h3-2": 3,
         "ex-h3-sch-h3-3": 3,
@@ -2845,6 +2850,11 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-h3-sch-h2-155": ["Toets 155 — Gemengd H1+H2 (H): Modellen, gewogen massa & oplossingen", "2026-12-04", "mix", "mimimwmmwiwmwmmwmwmo"],
         "ex-h3-sch-h2-156": ["Toets 156 — Gemengd H1+H2 (I): Rekenen in H1 en H2 (proefwerkstijl)", "2026-12-04", "mix", "mimimwmimwmmwwwmwmmo"],
         "ex-h3-sch-h2-157": ["Toets 157 — Gemengd H1+H2 (J): Grote eindtoets H1 + H2", "2026-12-04", "mix", "mmimimmmmwwwmiwwwmmo"],
+        "ex-h3-sch-h2-158": ["Toets 158 — Toetsstof H1+H2 (A): massapercentage, ionen, periodiek systeem", "2026-12-07", "mix", "imwmimmwmmmimwmmwwwo"],
+        "ex-h3-sch-h2-159": ["Toets 159 — Toetsstof H1+H2 (B): massapercentage, ionen, periodiek systeem", "2026-12-07", "mix", "imwmimmwmmmimwmmwwwo"],
+        "ex-h3-sch-h2-160": ["Toets 160 — Toetsstof H1+H2 (C): massapercentage, ionen, periodiek systeem", "2026-12-07", "mix", "imwmimmwmmmimwmmwwwo"],
+        "ex-h3-sch-h2-161": ["Toets 161 — Toetsstof H1+H2 (D): massapercentage, ionen, periodiek systeem", "2026-12-07", "mix", "imwmimmwmmmimwmmwwwo"],
+        "ex-h3-sch-h2-162": ["Toets 162 — Toetsstof H1+H2 (E): massapercentage, ionen, periodiek systeem", "2026-12-07", "mix", "imwmimmwmmmimwmmwwwo"],
         "ex-h3-sch-h3-1": ["Toets 1 — 3.1 Reactiekenmerken", "2026-09-23", "3.1", "mmmmmmmmmmmmwwwwiiio"],
         "ex-h3-sch-h3-2": ["Toets 2 — 3.2 Reactievergelijkingen", "2026-09-23", "3.2", "mmmmmmmmmmmwwwwiiiio"],
         "ex-h3-sch-h3-3": ["Toets 3 — 3.3 Massaverhoudingen", "2026-09-23", "3.3", "mmmmmmmmmmwwwwiiiiio"],
@@ -2921,7 +2931,7 @@ window.DURU_HOOFDSTUKKEN = {
       },
       "aantalExamens": {
         "1": 42,
-        "2": 107,
+        "2": 112,
         "3": 15,
         "4": 6,
         "5": 6,
@@ -3398,11 +3408,11 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-wiskunde-vlakke-35-9": ["Proeftoets 209 — §3.5 Rekenen met gelijkvormigheid (9/10, eindniveau)", "2026-12-05", "3.5", "iiwiwiiwmmiiimmmmiiw"],
         "ex-wiskunde-vlakke-35-10": ["Proeftoets 210 — §3.5 Rekenen met gelijkvormigheid (10/10, eindniveau)", "2026-12-05", "3.5", "mimiwwwimiimiiiwiimm"],
         "ex-wiskunde-vlakke-begrippen-1": ["Proeftoets 211 — Begrippentoets H3 Vlakke figuren", "2026-12-05", "begrippen", "mmmmmmmmmmmmiiwwwwww"],
-        "ex-wiskunde-herkansing-h3-30": ["Herkansing H3 · Stap voor stap 1 — brug, tunnel, top", "2026-12-05", "mix", "iiiiimiiiiiwimmiiiii"],
-        "ex-wiskunde-herkansing-h3-31": ["Herkansing H3 · Stap voor stap 2 — brug, tunnel, top", "2026-12-05", "mix", "iiiiimiwimmiimiiiimi"],
-        "ex-wiskunde-herkansing-h3-32": ["Herkansing H3 · Stap voor stap 3 — brug, tunnel, top", "2026-12-05", "mix", "iiiiimmiiiimiiiiiiii"],
-        "ex-wiskunde-herkansing-h3-33": ["Herkansing H3 · Stap voor stap 4 — brug, tunnel, top", "2026-12-05", "mix", "iiiiimmmmmiiiiiiwiii"],
-        "ex-wiskunde-herkansing-h3-34": ["Herkansing H3 · Stap voor stap 5 — brug, tunnel, top", "2026-12-05", "mix", "iiiiimimiimwmiiiiimi"]
+        "ex-wiskunde-herkansing-h3-30": ["Herkansing H3 · Stap voor stap 1 — brug, tunnel, top", "2026-12-06", "mix", "iiiiimiiiiiwimmiiiii"],
+        "ex-wiskunde-herkansing-h3-31": ["Herkansing H3 · Stap voor stap 2 — brug, tunnel, top", "2026-12-06", "mix", "iiiiimiwimmiimiiiimi"],
+        "ex-wiskunde-herkansing-h3-32": ["Herkansing H3 · Stap voor stap 3 — brug, tunnel, top", "2026-12-06", "mix", "iiiiimmiiiimiiiiiiii"],
+        "ex-wiskunde-herkansing-h3-33": ["Herkansing H3 · Stap voor stap 4 — brug, tunnel, top", "2026-12-06", "mix", "iiiiimmmmmiiiiiiwiii"],
+        "ex-wiskunde-herkansing-h3-34": ["Herkansing H3 · Stap voor stap 5 — brug, tunnel, top", "2026-12-06", "mix", "iiiiimimiimwmiiiiimi"]
       },
       "onderwerpHoofdstuk": {
         "h1-begrippen": 1,
