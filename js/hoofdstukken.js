@@ -1,6 +1,6 @@
 /* AUTO-GEGENEREERD door tools/build_hoofdstukken.js — NIET handmatig bewerken. */
 window.DURU_HOOFDSTUKKEN = {
-  "gegenereerd": "2026-12-07",
+  "gegenereerd": "2026-12-08",
   "jaar": "2026-2027",
   "vakken": {
     "aardrijkskunde": {
@@ -2681,6 +2681,11 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-h3-sch-h2-160": 2,
         "ex-h3-sch-h2-161": 2,
         "ex-h3-sch-h2-162": 2,
+        "ex-h3-sch-h2-163": 2,
+        "ex-h3-sch-h2-164": 2,
+        "ex-h3-sch-h2-165": 2,
+        "ex-h3-sch-h2-166": 2,
+        "ex-h3-sch-h2-167": 2,
         "ex-h3-sch-h3-1": 3,
         "ex-h3-sch-h3-2": 3,
         "ex-h3-sch-h3-3": 3,
@@ -2875,6 +2880,11 @@ window.DURU_HOOFDSTUKKEN = {
         "ex-h3-sch-h2-160": ["Toets 160 — Toetsstof H1+H2 (C): massapercentage, ionen, periodiek systeem", "2026-12-07", "mix", "imwmimmwmmmimwmmwwwo"],
         "ex-h3-sch-h2-161": ["Toets 161 — Toetsstof H1+H2 (D): massapercentage, ionen, periodiek systeem", "2026-12-07", "mix", "imwmimmwmmmimwmmwwwo"],
         "ex-h3-sch-h2-162": ["Toets 162 — Toetsstof H1+H2 (E): massapercentage, ionen, periodiek systeem", "2026-12-07", "mix", "imwmimmwmmmimwmmwwwo"],
+        "ex-h3-sch-h2-163": ["Toets 163 — Isotopen en gewogen gemiddelde (A)", "2026-12-08", "2.4", "mimmmmwwimmmmwwiwwmo"],
+        "ex-h3-sch-h2-164": ["Toets 164 — Isotopen en gewogen gemiddelde (B)", "2026-12-08", "2.4", "mimmmmwwimmmmwwiwwmo"],
+        "ex-h3-sch-h2-165": ["Toets 165 — Isotopen en gewogen gemiddelde (C)", "2026-12-08", "2.4", "mimmmmwwimmmmwwiwwmo"],
+        "ex-h3-sch-h2-166": ["Toets 166 — Isotopen en gewogen gemiddelde (D)", "2026-12-08", "2.4", "mimmmmwwimmmmwwiwwmo"],
+        "ex-h3-sch-h2-167": ["Toets 167 — Isotopen en gewogen gemiddelde (E)", "2026-12-08", "2.4", "mimmmmwwimmmmwwiwwmo"],
         "ex-h3-sch-h3-1": ["Toets 1 — 3.1 Reactiekenmerken", "2026-09-23", "3.1", "mmmmmmmmmmmmwwwwiiio"],
         "ex-h3-sch-h3-2": ["Toets 2 — 3.2 Reactievergelijkingen", "2026-09-23", "3.2", "mmmmmmmmmmmwwwwiiiio"],
         "ex-h3-sch-h3-3": ["Toets 3 — 3.3 Massaverhoudingen", "2026-09-23", "3.3", "mmmmmmmmmmwwwwiiiiio"],
@@ -2951,7 +2961,7 @@ window.DURU_HOOFDSTUKKEN = {
       },
       "aantalExamens": {
         "1": 42,
-        "2": 112,
+        "2": 117,
         "3": 15,
         "4": 6,
         "5": 6,
